@@ -1,0 +1,15 @@
+<%= form_with model: pet do |f| %>
+    <%= f.label :name %>
+    <%= f.text_field :name %>
+    <%= f.label :address %>
+    <%= f.text_field :address %>
+    <%= f.label :species %>
+    <%= f.text_field :species %>
+    <%= f.label :date_found %>
+    <%= f.datetime_local_field :date_found %>
+    <% if @action == "edit"  %>
+        <%= f.label :is_returned, "Returned to owner" %>
+        <%= f.check_box :is_returned %>
+    <% end  %>
+    <%= f.submit "Save" %>
+<% end  %>

@@ -1,0 +1,6 @@
+<h1>Details about <%= @pet.name %></h1>
+<h4>Species: <%= @pet.species %></h4>
+<p>Found at: <%= @pet.address %> <%= @pet.date_found %></p>
+
+<%= link_to "Edit pet", edit_pet_path(@pet) %>
+<%= link_to "To home", root_path %>

@@ -1,0 +1,9 @@
+<h1>All Found Pets</h1>
+
+<ul>
+    <% @pets.each do |pet|  %>
+        <li><%= link_to pet.name, pet_path(pet) %></li>
+    <% end  %>
+</ul>
+
+<%= link_to "Report lost pet", new_pet_path %>
